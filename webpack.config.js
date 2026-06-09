@@ -18,6 +18,6 @@ export default {
         path: path.resolve(__dirname, "dist"),
         publicPath: "",
     },
-    mode: "development",
-    watch: true,
+    mode: "production",
+    watch: false,
 };
